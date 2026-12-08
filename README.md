@@ -1,4 +1,9 @@
 # udacity_build_a_portfolio_site
+<!-- ressl-badges -->
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
+![HTML](https://img.shields.io/badge/HTML-E34C26)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
+
 Udacity Build a Portfolio Site
 
 ---
